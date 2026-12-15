@@ -1,6 +1,6 @@
 import os
 
-LINE = "Deployed Friday 4:59pm: my weekend is now just watching Grafana like a heart monitor, praying it stays boring."
+LINE = "Deployed Friday 4:59pm: my weekend is now watching Grafana like a heart monitor, praying the line stays boring."
 
 
 def main() -> None:
